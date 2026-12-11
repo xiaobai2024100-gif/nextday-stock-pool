@@ -1,26 +1,26 @@
 {
- "update_time": "2026-12-10 18:18:00",
- "signal_date": "2026-12-10",
+ "update_time": "2026-12-11 19:31:37",
+ "signal_date": "2026-12-11",
  "config_fp": "282132469c3e",
  "plan": {
-  "buy_date": "2026-12-11",
+  "buy_date": "2026-12-14",
   "buy_point": "开盘集合竞价(09:15-09:25挂单, 09:25成交)",
-  "sell_date": "2026-12-14",
+  "sell_date": "2026-12-15",
   "sell_point": "T+2 当日收盘卖出（15:00 收盘集合竞价，持有整个 T+2 交易日）",
   "position": "若开仓: 买入评分第1名 1 只, 最高 100% 总资产仓位(评分分档: ≥1.2→100%/≥1→100% 总资产); 平日不设缺口门槛, T+1 开盘价直接成交(仅停牌/一字涨停买不到); 高开减仓: 竞价缺口 ≥0.5%→60%(照常成交, 只降仓位); 池深分档: 当日达标票 ≥16只→100%/≥11只→50%/≥1只→不做(达标≠买入只数, 恒买评分第1名; 标了不做的, 深低开仍可由下面的 gap_floor 回满仓); 深低开回满仓: 竞价缺口 ≤-1% 且达标≥5只 → 撤销池深折价、回100%仓; 刀口保护: 信号日全市场涨跌中位数 >-0.5% 且个股超额下跌≤-4pp → 不参与(个股独跌≠系统性错杀); 恐慌日回满仓: 全市场涨跌中位数 ≤-1.5% → 撤销评分/池深折价回100%仓; 恐慌加仓: 信号日全市场涨跌中位数落在 [-2.5%, -1%] → 仓位×1.5(超过100%的部分按融资利率计息); 风控日: 只在竞价缺口 ≤-2.5% 时按40%仓接恐慌深跌, 否则空仓; 出场: T+2 当日收盘卖出（15:00 收盘集合竞价，持有整个 T+2 交易日）(遵守A股T+1制度, 无当日卖出)"
  },
  "strategy": "次日开盘买入 · T+2收盘卖出（15:00）（趋势内缩量回调+次日开盘价成交＋备选补位:隔夜动量/深跌阳线反转/趋势回踩5日线）",
  "regime": {
   "ok": false,
-  "breadth": 0.586,
+  "breadth": 0.698,
   "mkt_above_ma": false,
   "block_days": 10,
   "max_block_days": 0,
   "reenter_frac": null,
   "stress": {
-   "dn": 6,
-   "up": 62,
-   "dn_ratio": 0.108,
+   "dn": 12,
+   "up": 61,
+   "dn_ratio": 0.215,
    "band": {
     "n": 546,
     "mean": 1.26,
@@ -31,71 +31,71 @@
   "note": "大盘风控触发(连续第10日): 次日只在竞价缺口 ≤-2.5% 时按40%仓位接恐慌深跌, 否则空仓"
  },
  "stats": {
-  "universe": 5582,
+  "universe": 5583,
   "mode": "dip",
   "non_st_board": 3053,
-  "liquidity": 871,
-  "price_action": 10,
+  "liquidity": 1007,
+  "price_action": 58,
   "trend_ok": 3,
   "scored": 3
  },
  "picks": [
   {
-   "code": "000409.SZ",
-   "name": "云鼎科技",
-   "close": 9.2,
-   "pct": -4.17,
-   "amount_yi": 5.51,
-   "turnover_rate": 10.0,
-   "vol_ratio": 0.96,
-   "mom20": 6.9,
-   "score": 0.477,
-   "_top2": 0.051,
-   "reasons": "回调-4.2%、量比0.96(缩量)、20日动量7%、乖离5.7%、换手10.0%、次日竞价深低开承接",
+   "code": "000628.SZ",
+   "name": "高新发展",
+   "close": 47.7,
+   "pct": -4.58,
+   "amount_yi": 7.85,
+   "turnover_rate": 8.53,
+   "vol_ratio": 0.7,
+   "mom20": 12.7,
+   "score": 0.971,
+   "_top2": -0.113,
+   "reasons": "回调-4.6%、量比0.70(缩量)、20日动量13%、乖离-2.3%、换手8.5%、次日竞价深低开承接",
    "strategy": "dip",
    "strategy_cn": "主力·趋势缩量回调",
    "pa": {
-    "structure": "前波段低点 7.29（现价高 26.2%）",
-    "effort": "涨日量/跌日量 1.24（需求占优）",
-    "auction": "近10日冲高回落 1 次 / 收上前高 3 次（突破被接受）",
-    "retain": "收盘在 20 日区间 47% 处",
-    "relative": "20日相对强弱 14.7pp（强于市场中位）",
-    "falsify": "T+1 收盘跌破 9.03（T 日最低）且放量 → 承接失败, 回调判断作废; 结构位 7.29",
-    "falsify_price": 9.03,
-    "structure_price": 7.29,
-    "ud_vol20": 1.24,
-    "reject10": 1,
-    "accept10": 3,
-    "rng_pos20": 0.47,
-    "rs20": 14.65
+    "structure": "前波段低点 40.50（现价高 17.8%）",
+    "effort": "涨日量/跌日量 1.04（弱平衡）",
+    "auction": "近10日冲高回落 0 次 / 收上前高 2 次（突破被接受）",
+    "retain": "收盘在 20 日区间 45% 处",
+    "relative": "20日相对强弱 18.2pp（强于市场中位）",
+    "falsify": "T+1 收盘跌破 46.99（T 日最低）且放量 → 承接失败, 回调判断作废; 结构位 40.50",
+    "falsify_price": 46.99,
+    "structure_price": 40.5,
+    "ud_vol20": 1.04,
+    "reject10": 0,
+    "accept10": 2,
+    "rng_pos20": 0.446,
+    "rs20": 18.17
    },
    "pool": "main",
    "pool_n": 3
   }
  ],
  "review": {
-  "publish_date": "2026-12-09",
-  "buy_date": "2026-12-10",
+  "publish_date": "2026-12-10",
+  "buy_date": "2026-12-11",
   "bought": false,
   "planned_pos_pct": 0.0,
   "items": [
    {
-    "code": "603898.SH",
-    "name": "好莱客",
-    "close": 14.07,
-    "pct": 2.33,
-    "high_ref": 14.26,
-    "low_ref": 13.66,
-    "state": "neutral"
+    "code": "000409.SZ",
+    "name": "云鼎科技",
+    "close": 10.12,
+    "pct": 10.0,
+    "high_ref": 9.98,
+    "low_ref": 9.03,
+    "state": "accept"
    }
   ],
-  "n_accept": 0,
+  "n_accept": 1,
   "n_break": 0
  },
  "capacity": {
-  "code": "000409.SZ",
-  "amt_yi": 5.51,
-  "cap_open_wan": 76.6,
+  "code": "000628.SZ",
+  "amt_yi": 7.85,
+  "cap_open_wan": 109.1,
   "ladder": [
    {
     "wan": 10,
@@ -107,14 +107,14 @@
    },
    {
     "wan": 100,
-    "wait": 3
+    "wait": 1
    },
    {
     "wan": 300,
-    "wait": 10
+    "wait": 5
    }
   ],
-  "sell_open_wan": 80.4,
+  "sell_open_wan": 114.6,
   "sell_ladder": [
    {
     "wan": 10,
@@ -126,25 +126,25 @@
    },
    {
     "wan": 100,
-    "wait": 15
+    "wait": 5
    },
    {
     "wan": 300,
-    "wait": 30
+    "wait": 15
    }
   ]
  },
  "fillin": null,
  "plans": {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "main": {
    "strategy": "dip",
    "strategy_cn": "主方案 · 抄底(缩量阴线回调)",
-   "code": "000409.SZ",
-   "name": "云鼎科技",
-   "close": 9.2,
-   "pct": -4.17,
-   "score": 0.477,
+   "code": "000628.SZ",
+   "name": "高新发展",
+   "close": 47.7,
+   "pct": -4.58,
+   "score": 0.971,
    "score_kind": "横截面 z 分(当日同池比较, 非 0~100)",
    "score_band": {
     "band": "< 1.0（低于质量门槛）",
@@ -156,43 +156,43 @@
     "wall": null,
     "below_gate": true
    },
-   "signal": "回调-4.2%、量比0.96(缩量)、20日动量7%、乖离5.7%、换手10.0%、次日竞价深低开承接",
+   "signal": "回调-4.6%、量比0.70(缩量)、20日动量13%、乖离-2.3%、换手8.5%、次日竞价深低开承接",
    "observe": [
-    "系统口径: 空仓 —— 首选评分 0.48 < 门槛 1(横截面 z 分): 当日质量不足, 空仓不参与(与回测 min_top1_score 同口径)",
+    "系统口径: 空仓 —— 首选评分 0.97 < 门槛 1(横截面 z 分): 当日质量不足, 空仓不参与(与回测 min_top1_score 同口径)",
     "池深: 达标3只→当日不做(池窄=孤立回调)",
     "开盘涨幅 < 10% 且非一字/非停牌才买得到 [回测口径]",
-    "价格行为·前波段低点 7.29（现价高 26.2%）",
-    "价格行为·涨日量/跌日量 1.24（需求占优）",
-    "价格行为·近10日冲高回落 1 次 / 收上前高 3 次（突破被接受）",
-    "价格行为·收盘在 20 日区间 47% 处",
-    "价格行为·20日相对强弱 14.7pp（强于市场中位）"
+    "价格行为·前波段低点 40.50（现价高 17.8%）",
+    "价格行为·涨日量/跌日量 1.04（弱平衡）",
+    "价格行为·近10日冲高回落 0 次 / 收上前高 2 次（突破被接受）",
+    "价格行为·收盘在 20 日区间 45% 处",
+    "价格行为·20日相对强弱 18.2pp（强于市场中位）"
    ],
    "abort": [
     "开盘涨幅 >= 10%(一字/接近涨停) [回测口径]",
     "停牌或全天无成交 [回测口径]",
     "开盘跌幅 <= -5%: 深破位, 修复概率显著下降 [未回测, 经验规则]",
-    "价格行为反证: T+1 收盘跌破 9.03（T 日最低）且放量 → 承接失败, 回调判断作废; 结构位 7.29"
+    "价格行为反证: T+1 收盘跌破 46.99（T 日最低）且放量 → 承接失败, 回调判断作废; 结构位 40.50"
    ],
    "pa": {
-    "structure": "前波段低点 7.29（现价高 26.2%）",
-    "effort": "涨日量/跌日量 1.24（需求占优）",
-    "auction": "近10日冲高回落 1 次 / 收上前高 3 次（突破被接受）",
-    "retain": "收盘在 20 日区间 47% 处",
-    "relative": "20日相对强弱 14.7pp（强于市场中位）",
-    "falsify": "T+1 收盘跌破 9.03（T 日最低）且放量 → 承接失败, 回调判断作废; 结构位 7.29",
-    "falsify_price": 9.03,
-    "structure_price": 7.29,
-    "ud_vol20": 1.24,
-    "reject10": 1,
-    "accept10": 3,
-    "rng_pos20": 0.47,
-    "rs20": 14.65
+    "structure": "前波段低点 40.50（现价高 17.8%）",
+    "effort": "涨日量/跌日量 1.04（弱平衡）",
+    "auction": "近10日冲高回落 0 次 / 收上前高 2 次（突破被接受）",
+    "retain": "收盘在 20 日区间 45% 处",
+    "relative": "20日相对强弱 18.2pp（强于市场中位）",
+    "falsify": "T+1 收盘跌破 46.99（T 日最低）且放量 → 承接失败, 回调判断作废; 结构位 40.50",
+    "falsify_price": 46.99,
+    "structure_price": 40.5,
+    "ud_vol20": 1.04,
+    "reject10": 0,
+    "accept10": 2,
+    "rng_pos20": 0.446,
+    "rs20": 18.17
    },
    "exit": "T+2 当日 15:00 收盘集合竞价卖出(持满整个 T+2 交易日)",
    "dates": {
-    "signal": "2026-12-10",
-    "buy": "2026-12-11",
-    "exit": "2026-12-14",
+    "signal": "2026-12-11",
+    "buy": "2026-12-14",
+    "exit": "2026-12-15",
     "hold_trading_days": 1,
     "exact": true,
     "note": "T 日收盘出信号 → T+1 开盘买入 → T+2 收盘卖出, 占用 2 个交易日"
@@ -201,8 +201,8 @@
    "position_pct": 0.0,
    "limit_order": {
     "place_by": "09:24",
-    "price": 9.2,
-    "deep_gap_price": 8.97,
+    "price": 47.7,
+    "deep_gap_price": 46.51,
     "deep_gap_frac": 0.4,
     "fill_rule": "集合竞价撮合价 <= 挂单价才成交; 成交价即开盘价, 无滑点",
     "sell_rule": "T+2 日 14:57 后挂跌停价卖出; 收盘集合竞价统一结算价为当日收盘价, 无滑点",
@@ -252,7 +252,7 @@
  },
  "t1_decision": {
   "allow_buy": false,
-  "buy_note": "首选评分 0.48 < 门槛 1(横截面 z 分): 当日质量不足, 空仓不参与(与回测 min_top1_score 同口径)",
+  "buy_note": "首选评分 0.97 < 门槛 1(横截面 z 分): 当日质量不足, 空仓不参与(与回测 min_top1_score 同口径)",
   "panic_day": false,
   "floor_pct": null,
   "position_pct": 0.0,
@@ -260,31 +260,31 @@
   "month_cap_active": false,
   "cap_note": "",
   "score_gate": 1.0,
-  "top_score": 0.477,
+  "top_score": 0.971,
   "gate_blocked": true,
   "score_tier_mult": 1.0,
   "score_tier_note": null,
   "pool_n": 3,
   "pool_tier_mult": 0.0,
   "pool_tier_note": "达标3只→当日不做(池窄=孤立回调)",
-  "mkt_ret_pct": 1.27,
+  "mkt_ret_pct": 0.17,
   "knife_mult": 0.0,
-  "knife_note": "大盘中位数+1.3%而个股超额-5.4pp→不参与(个股独跌)",
+  "knife_note": "大盘中位数+0.2%而个股超额-4.8pp→不参与(个股独跌)",
   "mkt_floor_note": null,
   "gap_tier_note": "≥0.5%→60%",
   "steps": [
    {
     "rank": 1,
-    "code": "000409.SZ",
-    "name": "云鼎科技",
-    "score": 0.477,
-    "close": 9.2,
-    "pct": -4.17,
+    "code": "000628.SZ",
+    "name": "高新发展",
+    "score": 0.971,
+    "close": 47.7,
+    "pct": -4.58,
     "pool": "main",
     "strategy": "dip",
     "strategy_cn": "主力·趋势缩量回调",
     "pool_n": 3,
-    "rule": "评分 0.48 < 门槛 1 → 不参与(空仓)",
+    "rule": "评分 0.97 < 门槛 1 → 不参与(空仓)",
     "fallback": ""
    }
   ],
@@ -315,7 +315,7 @@
  },
  "wait": {
   "last_fill": "2026-12-07",
-  "days": 3,
+  "days": 4,
   "pct_rank": 30.0,
   "n30": 1,
   "hist30": 6.3,
@@ -330,172 +330,173 @@
  },
  "track": [
   {
+   "signal_date": "2026-12-11",
+   "code": "000628.SZ",
+   "name": "高新发展",
+   "close": 47.7,
+   "latest_close": 47.7,
+   "chg_pct": 0.0
+  },
+  {
    "signal_date": "2026-12-10",
    "code": "000409.SZ",
    "name": "云鼎科技",
    "close": 9.2,
-   "latest_close": 9.2,
-   "chg_pct": 0.0
+   "latest_close": 10.12,
+   "chg_pct": 10.0
   },
   {
    "signal_date": "2026-12-09",
    "code": "603898.SH",
    "name": "好莱客",
    "close": 13.75,
-   "latest_close": 14.07,
-   "chg_pct": 2.33
+   "latest_close": 14.28,
+   "chg_pct": 3.85
   },
   {
    "signal_date": "2026-12-08",
    "code": "603898.SH",
    "name": "好莱客",
    "close": 14.26,
-   "latest_close": 14.07,
-   "chg_pct": -1.33
+   "latest_close": 14.28,
+   "chg_pct": 0.14
   },
   {
    "signal_date": "2026-12-07",
    "code": "603887.SH",
    "name": "城地香江",
    "close": 8.28,
-   "latest_close": 8.08,
-   "chg_pct": -2.42
+   "latest_close": 7.75,
+   "chg_pct": -6.4
   },
   {
    "signal_date": "2026-12-04",
    "code": "603286.SH",
    "name": "日盈电子",
    "close": 53.23,
-   "latest_close": 54.9,
-   "chg_pct": 3.14
+   "latest_close": 55.0,
+   "chg_pct": 3.33
   },
   {
    "signal_date": "2026-12-03",
    "code": "603706.SH",
    "name": "东方环宇",
    "close": 21.16,
-   "latest_close": 18.39,
-   "chg_pct": -13.09
+   "latest_close": 18.42,
+   "chg_pct": -12.95
   },
   {
    "signal_date": "2026-12-02",
    "code": "603236.SH",
    "name": "移远通信",
    "close": 91.32,
-   "latest_close": 79.14,
-   "chg_pct": -13.34
+   "latest_close": 76.81,
+   "chg_pct": -15.89
   },
   {
    "signal_date": "2026-12-01",
    "code": "603706.SH",
    "name": "东方环宇",
    "close": 20.39,
-   "latest_close": 18.39,
-   "chg_pct": -9.81
+   "latest_close": 18.42,
+   "chg_pct": -9.66
   },
   {
    "signal_date": "2026-11-30",
    "code": "605599.SH",
    "name": "菜百股份",
    "close": 15.8,
-   "latest_close": 16.65,
-   "chg_pct": 5.38
+   "latest_close": 16.67,
+   "chg_pct": 5.51
   },
   {
    "signal_date": "2026-11-27",
    "code": "600499.SH",
    "name": "科达制造",
    "close": 12.98,
-   "latest_close": 13.43,
-   "chg_pct": 3.47
+   "latest_close": 13.35,
+   "chg_pct": 2.85
   },
   {
    "signal_date": "2026-11-26",
    "code": "603345.SH",
    "name": "安井食品",
    "close": 90.81,
-   "latest_close": 96.6,
-   "chg_pct": 6.38
+   "latest_close": 96.77,
+   "chg_pct": 6.56
   },
   {
    "signal_date": "2026-11-25",
    "code": "600510.SH",
    "name": "黑牡丹",
    "close": 6.66,
-   "latest_close": 8.17,
-   "chg_pct": 22.67
+   "latest_close": 8.4,
+   "chg_pct": 26.13
   },
   {
    "signal_date": "2026-11-24",
    "code": "002867.SZ",
    "name": "周大生",
    "close": 11.17,
-   "latest_close": 12.43,
-   "chg_pct": 11.28
+   "latest_close": 12.83,
+   "chg_pct": 14.86
   },
   {
    "signal_date": "2026-11-23",
    "code": "601107.SH",
    "name": "四川成渝",
    "close": 7.0,
-   "latest_close": 6.59,
-   "chg_pct": -5.86
+   "latest_close": 6.71,
+   "chg_pct": -4.14
   },
   {
    "signal_date": "2026-11-20",
    "code": "000700.SZ",
    "name": "模塑科技",
    "close": 13.11,
-   "latest_close": 17.06,
-   "chg_pct": 30.13
+   "latest_close": 16.92,
+   "chg_pct": 29.06
   },
   {
    "signal_date": "2026-11-19",
    "code": "603901.SH",
    "name": "永创智能",
    "close": 9.37,
-   "latest_close": 10.19,
-   "chg_pct": 8.75
+   "latest_close": 10.5,
+   "chg_pct": 12.06
   },
   {
    "signal_date": "2026-11-18",
    "code": "603286.SH",
    "name": "日盈电子",
    "close": 51.59,
-   "latest_close": 54.9,
-   "chg_pct": 6.42
+   "latest_close": 55.0,
+   "chg_pct": 6.61
   },
   {
    "signal_date": "2026-11-17",
    "code": "002275.SZ",
    "name": "桂林三金",
    "close": 12.92,
-   "latest_close": 13.0,
-   "chg_pct": 0.62
+   "latest_close": 13.17,
+   "chg_pct": 1.93
   },
   {
    "signal_date": "2026-11-16",
    "code": "603683.SH",
    "name": "晶华新材",
    "close": 16.35,
-   "latest_close": 13.6,
-   "chg_pct": -16.82
-  },
-  {
-   "signal_date": "2026-11-13",
-   "code": "603341.SH",
-   "name": "龙旗科技",
-   "close": 36.23,
-   "latest_close": 31.45,
-   "chg_pct": -13.19
+   "latest_close": 13.63,
+   "chg_pct": -16.64
   }
  ],
  "data_quality": {
   "anomalies": [
-   "疑似除权: pct与收盘昨收不一致共2条(601860.SH, 603101.SH等, 除权日属正常)"
+   "新股上市首日1只(920113.BJ等, pct脏值已在指标层置NaN, 正常)",
+   "疑似除权: pct与收盘昨收不一致共4条(600901.SH, 601328.SH, 601658.SH, 601988.SH等, 除权日属正常)"
   ],
   "errors": [],
-  "rows": 5582
+  "rows": 5583
  },
  "disclaimer": "本候选池为量化模型自动生成, 仅供研究参考, 不构成任何投资建议。股市有风险, 入市需谨慎。"
 }
