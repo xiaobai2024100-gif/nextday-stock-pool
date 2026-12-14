@@ -6,6 +6,43 @@
  },
  "records": [
   {
+   "publish_date": "2026-12-14",
+   "buy_date": "2026-12-15",
+   "sell_date": "2026-12-16",
+   "regime_ok": false,
+   "allow_buy": false,
+   "position_pct": 0.0,
+   "pool_n": 5,
+   "picks": [
+    {
+     "code": "603097.SH",
+     "name": "江苏华辰",
+     "close": 21.09,
+     "pct": -5.81,
+     "reasons": "回调-5.8%、量比1.72(缩量)、20日动量5%、乖离1.3%、换手3.6%、次日竞价深低开承接",
+     "pa": {
+      "structure": "前波段低点 17.37（现价高 21.4%）",
+      "effort": "涨日量/跌日量 0.80（跌日更放量，供给占优）",
+      "auction": "近10日冲高回落 3 次 / 收上前高 1 次（上方拒绝为主）",
+      "retain": "收盘在 20 日区间 59% 处",
+      "relative": "20日相对强弱 8.0pp（强于市场中位）",
+      "falsify": "T+1 收盘跌破 20.57（T 日最低）且放量 → 承接失败, 回调判断作废; 结构位 17.37",
+      "falsify_price": 20.57,
+      "structure_price": 17.37,
+      "ud_vol20": 0.8,
+      "reject10": 3,
+      "accept10": 1,
+      "rng_pos20": 0.594,
+      "rs20": 7.98
+     },
+     "pool": "main",
+     "strategy_cn": "主力·趋势缩量回调"
+    }
+   ],
+   "status": "待结算",
+   "config_fp": "282132469c3e"
+  },
+  {
    "publish_date": "2026-12-11",
    "buy_date": "2026-12-14",
    "sell_date": "2026-12-15",
@@ -40,7 +77,10 @@
     }
    ],
    "status": "待结算",
-   "config_fp": "282132469c3e"
+   "config_fp": "282132469c3e",
+   "skip_chain": [
+    "第1名 高新发展: 缺口2.9%未达承接线-2.5%"
+   ]
   },
   {
    "publish_date": "2026-12-10",
@@ -76,7 +116,7 @@
      "strategy_cn": "主力·趋势缩量回调"
     }
    ],
-   "status": "持仓中",
+   "status": "已结算",
    "config_fp": "282132469c3e",
    "executed": {
     "rank": 1,
@@ -85,16 +125,23 @@
     "buy_date": "2026-12-11",
     "buy_px": 8.91,
     "sell_date": "2026-12-14",
-    "sell_px": null,
-    "ret_pct": null,
+    "sell_px": 11.13,
+    "ret_pct": 24.54,
     "position_pct": 0.0,
     "pos_note": "大盘中位数+0.0%而个股超额-4.2pp→不参与(个股独跌)",
     "gap_pct": -3.15,
     "pool_n": null,
-    "chain": [],
-    "holding": true
+    "chain": []
    },
-   "skipped_codes": []
+   "skipped_codes": [],
+   "realized": {
+    "buy_date": "2026-12-11",
+    "sell_date": "2026-12-14",
+    "n_traded": 1,
+    "n_skipped": 0,
+    "avg_ret_pct": 24.54,
+    "win": 1
+   }
   },
   {
    "publish_date": "2026-12-09",
