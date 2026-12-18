@@ -6,6 +6,43 @@
  },
  "records": [
   {
+   "publish_date": "2026-12-18",
+   "buy_date": "2026-12-21",
+   "sell_date": "2026-12-22",
+   "regime_ok": false,
+   "allow_buy": true,
+   "position_pct": 40.0,
+   "pool_n": 59,
+   "picks": [
+    {
+     "code": "600839.SH",
+     "name": "四川长虹",
+     "close": 6.43,
+     "pct": -4.6,
+     "reasons": "回调-4.6%、量比0.69(缩量)、20日动量22%、乖离-11.2%、换手8.2%、次日竞价深低开承接",
+     "pa": {
+      "structure": "前波段低点 5.03（现价高 27.8%）",
+      "effort": "涨日量/跌日量 1.78（需求占优）",
+      "auction": "近10日冲高回落 1 次 / 收上前高 1 次",
+      "retain": "收盘在 20 日区间 31% 处",
+      "relative": "20日相对强弱 15.4pp（强于市场中位）",
+      "falsify": "T+1 收盘跌破 6.41（T 日最低）且放量 → 承接失败, 回调判断作废; 结构位 5.03",
+      "falsify_price": 6.41,
+      "structure_price": 5.03,
+      "ud_vol20": 1.78,
+      "reject10": 1,
+      "accept10": 1,
+      "rng_pos20": 0.314,
+      "rs20": 15.41
+     },
+     "pool": "main",
+     "strategy_cn": "主力·趋势缩量回调"
+    }
+   ],
+   "status": "待结算",
+   "config_fp": "282132469c3e"
+  },
+  {
    "publish_date": "2026-12-17",
    "buy_date": "2026-12-18",
    "sell_date": "2026-12-21",
@@ -40,7 +77,10 @@
     }
    ],
    "status": "待结算",
-   "config_fp": "282132469c3e"
+   "config_fp": "282132469c3e",
+   "skip_chain": [
+    "第1名 立航科技: 缺口0.9%未达承接线-2.5%"
+   ]
   },
   {
    "publish_date": "2026-12-16",
@@ -76,10 +116,13 @@
      "strategy_cn": "主力·趋势缩量回调"
     }
    ],
-   "status": "待结算",
+   "status": "无成交",
    "config_fp": "282132469c3e",
    "skip_chain": [
     "第1名 泉阳泉: 缺口-0.2%未达承接线-2.5%"
+   ],
+   "skipped_codes": [
+    "600189.SH"
    ]
   },
   {

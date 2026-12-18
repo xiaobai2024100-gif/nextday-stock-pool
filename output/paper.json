@@ -2,8 +2,8 @@
  "meta": {
   "created": "2026-11-02",
   "version": 1,
-  "updated": "2026-12-17 23:05:51",
-  "n": 34
+  "updated": "2026-12-18 22:59:17",
+  "n": 35
  },
  "records": [
   {
@@ -927,8 +927,34 @@
    "floor_pct": null,
    "condition": "大盘中位数+0.0%而个股超额-4.7pp→不参与(个股独跌): 个股独立下跌(非系统性错杀), 当日不参与(与回测 knife_tiers mult=0 同口径)",
    "fallbacks": [],
-   "state": "planned",
+   "state": "void",
    "recorded_at": "2026-12-17 23:05:49",
+   "buy_px": null,
+   "sell_px": null,
+   "gap_pct": 0.858,
+   "ret_gross_pct": null,
+   "ret_net_pct": null,
+   "weighted_pct": null,
+   "exec": null,
+   "note": "风控未触发(缺口 +0.86% 未达 None%), 按规则空仓"
+  },
+  {
+   "signal_date": "20261218",
+   "buy_date": "20261221",
+   "sell_date": "20261222",
+   "code": "600839.SH",
+   "name": "四川长虹",
+   "rank": 1,
+   "score": 2.26,
+   "strategy": "dip",
+   "regime_ok": false,
+   "allow_buy": true,
+   "plan_pos_pct": 40.0,
+   "floor_pct": -2.5,
+   "condition": "风控中(连续第10日): 只接恐慌深跌 —— 开盘缺口≤-2.5%才买, 仓位按40%执行; 缺口不够深则当日空仓; 若竞价缺口 ≥0.5%→60% 则按该比例减仓(照常成交, 不弃单)",
+   "fallbacks": [],
+   "state": "planned",
+   "recorded_at": "2026-12-18 22:59:15",
    "buy_px": null,
    "sell_px": null,
    "gap_pct": null,
@@ -940,13 +966,13 @@
   }
  ],
  "stats": {
-  "n_signal": 34,
+  "n_signal": 35,
   "n_closed": 1,
   "n_holding": 0,
   "n_planned": 1,
-  "n_void": 32,
+  "n_void": 33,
   "void_reasons": {
-   "风控未触发": 31,
+   "风控未触发": 32,
    "信号日决策为不买": 1
   },
   "win_pct": 100.0,
