@@ -6,6 +6,43 @@
  },
  "records": [
   {
+   "publish_date": "2026-12-22",
+   "buy_date": "2026-12-23",
+   "sell_date": "2026-12-24",
+   "regime_ok": false,
+   "allow_buy": true,
+   "position_pct": 40.0,
+   "pool_n": 98,
+   "picks": [
+    {
+     "code": "000062.SZ",
+     "name": "深圳华强",
+     "close": 21.19,
+     "pct": -4.89,
+     "reasons": "回调-4.9%、量比1.12(缩量)、20日动量21%、乖离-7.4%、换手4.8%、次日竞价深低开承接",
+     "pa": {
+      "structure": "前波段低点 16.15（现价高 31.2%）",
+      "effort": "涨日量/跌日量 1.15（弱平衡）",
+      "auction": "近10日冲高回落 0 次 / 收上前高 0 次",
+      "retain": "收盘在 20 日区间 38% 处",
+      "relative": "20日相对强弱 16.6pp（强于市场中位）",
+      "falsify": "T+1 收盘跌破 20.65（T 日最低）且放量 → 承接失败, 回调判断作废; 结构位 16.15",
+      "falsify_price": 20.65,
+      "structure_price": 16.15,
+      "ud_vol20": 1.15,
+      "reject10": 0,
+      "accept10": 0,
+      "rng_pos20": 0.382,
+      "rs20": 16.63
+     },
+     "pool": "main",
+     "strategy_cn": "主力·趋势缩量回调"
+    }
+   ],
+   "status": "待结算",
+   "config_fp": "282132469c3e"
+  },
+  {
    "publish_date": "2026-12-18",
    "buy_date": "2026-12-21",
    "sell_date": "2026-12-22",
@@ -39,8 +76,14 @@
      "strategy_cn": "主力·趋势缩量回调"
     }
    ],
-   "status": "待结算",
-   "config_fp": "282132469c3e"
+   "status": "无成交",
+   "config_fp": "282132469c3e",
+   "skip_chain": [
+    "第1名 四川长虹: 缺口0.5%未达承接线-2.5%"
+   ],
+   "skipped_codes": [
+    "600839.SH"
+   ]
   },
   {
    "publish_date": "2026-12-17",
@@ -76,10 +119,13 @@
      "strategy_cn": "主力·趋势缩量回调"
     }
    ],
-   "status": "待结算",
+   "status": "无成交",
    "config_fp": "282132469c3e",
    "skip_chain": [
     "第1名 立航科技: 缺口0.9%未达承接线-2.5%"
+   ],
+   "skipped_codes": [
+    "603261.SH"
    ]
   },
   {
