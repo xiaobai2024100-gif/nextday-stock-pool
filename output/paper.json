@@ -2,8 +2,8 @@
  "meta": {
   "created": "2026-11-02",
   "version": 1,
-  "updated": "2026-12-23 23:47:42",
-  "n": 37
+  "updated": "2026-12-24 23:41:25",
+  "n": 38
  },
  "records": [
   {
@@ -1005,8 +1005,34 @@
    "floor_pct": -2.5,
    "condition": "风控中(连续第10日): 只接恐慌深跌 —— 开盘缺口≤-2.5%才买, 仓位按40%执行; 缺口不够深则当日空仓; 若竞价缺口 ≥0.5%→60% 则按该比例减仓(照常成交, 不弃单); 全市场下跌(中位数-2.4%)→回100%仓",
    "fallbacks": [],
-   "state": "planned",
+   "state": "void",
    "recorded_at": "2026-12-23 23:47:40",
+   "buy_px": null,
+   "sell_px": null,
+   "gap_pct": 1.493,
+   "ret_gross_pct": null,
+   "ret_net_pct": null,
+   "weighted_pct": null,
+   "exec": null,
+   "note": "风控未触发(缺口 +1.49% 未达 -2.5%), 按规则空仓"
+  },
+  {
+   "signal_date": "20261224",
+   "buy_date": "20261225",
+   "sell_date": "20261228",
+   "code": "000409.SZ",
+   "name": "云鼎科技",
+   "rank": 1,
+   "score": 1.292,
+   "strategy": "dip",
+   "regime_ok": false,
+   "allow_buy": false,
+   "plan_pos_pct": 0.0,
+   "floor_pct": null,
+   "condition": "大盘中位数+0.2%而个股超额-4.1pp→不参与(个股独跌): 个股独立下跌(非系统性错杀), 当日不参与(与回测 knife_tiers mult=0 同口径)",
+   "fallbacks": [],
+   "state": "planned",
+   "recorded_at": "2026-12-24 23:41:23",
    "buy_px": null,
    "sell_px": null,
    "gap_pct": null,
@@ -1018,13 +1044,13 @@
   }
  ],
  "stats": {
-  "n_signal": 37,
+  "n_signal": 38,
   "n_closed": 1,
   "n_holding": 0,
   "n_planned": 1,
-  "n_void": 35,
+  "n_void": 36,
   "void_reasons": {
-   "风控未触发": 34,
+   "风控未触发": 35,
    "信号日决策为不买": 1
   },
   "win_pct": 100.0,
